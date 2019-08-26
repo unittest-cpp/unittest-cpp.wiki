@@ -25,4 +25,8 @@ You should use this variable to add the include path for your unit test executab
 
     include_directories(${UTPP_INCLUDE_DIRS})
 
+Also, to have the linker resolve the library symbols you should add:
+
+    target_link_libraries(foo UnitTest++)
+
 Now you should be able to build and test!
